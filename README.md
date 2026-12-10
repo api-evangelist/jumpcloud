@@ -185,7 +185,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [JumpCloud Agentic Access](https://apis.io/agentic-access/jumpcloud/jumpcloud-agentic-access/)
 
-#### JSON Schema (118)
+#### JSON Schema (222)
 
 The data models the API reads and writes.
 
@@ -207,14 +207,14 @@ The data models the API reads and writes.
 - [Apple MDM Patch](https://apis.io/schemas/jumpcloud/jumpcloud-apple-mdm-patch/)
 - [Apple MDM Public Key Certificate](https://apis.io/schemas/jumpcloud/jumpcloud-apple-mdm-public-key-cert/)
 - [Apple MDM Signed CSR PList](https://apis.io/schemas/jumpcloud/jumpcloud-apple-mdm-signed-csr-plist/)
+- [Application](https://apis.io/schemas/jumpcloud/jumpcloud-application/)
+- [ApplicationAssociationRequest](https://apis.io/schemas/jumpcloud/jumpcloud-application-association-request/)
 - [AuthnPolicy](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy/)
 - [AuthnPolicyEvaluationsDetailsRequest](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy-evaluations-details-request/)
 - [AuthnPolicyEvaluationsDetailsResponse](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy-evaluations-details-response/)
 - [AuthnPolicyEvaluationsFilterOptionsRequest](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy-evaluations-filter-options-request/)
 - [AuthnPolicyEvaluationsOptionsResponse](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy-evaluations-options-response/)
-- [AuthnPolicyEvaluationsSummaryResponse](https://apis.io/schemas/jumpcloud/jumpcloud-authn-policy-evaluations-summary-response/)
-- [Bulk Schedule User State Change Create](https://apis.io/schemas/jumpcloud/jumpcloud-bulk-scheduled-statechange-create/)
-- …and 93 more published on APIs.io
+- …and 197 more published on APIs.io
 
 #### JSON-LD (1)
 
